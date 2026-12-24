@@ -1,0 +1,13 @@
+
+
+
+    .mobulename li {
+        width: 33.33%;
+    }
+
+        .mobulename li a {
+            font-size: 1.1rem;
+        }
+    .downloadbox{ padding:15px; border-radius:8px; box-shadow:0px 0px 15px rgba(0,0,0,.5); text-align:center; background-color:#fff;}
+        .downloadbox p { display:block;
+        }

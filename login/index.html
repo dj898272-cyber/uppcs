@@ -1,0 +1,218 @@
+<html><head>
+    <meta name="viewport" content="width=device-width">
+    <title>Login</title>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+    <link rel="shortcut icon" href="../images/favicon.png">
+    <link href="online/content/css/bootstrap.css" rel="stylesheet">
+    <link href="online/content/css/all.css" rel="stylesheet">
+    <link href="online/content/css/custom_themeapplicant.css" rel="stylesheet">
+    <link href="online/content/css/responsive.css" rel="stylesheet">
+    <link href="online/content/css/nanoscroller.css" rel="stylesheet">
+    <link href="online/content/css/sweetalert.css" rel="stylesheet">
+<script src="liecbddmkiiihnedobmlmillhodjkdmb/js/recordconsoleevents.js"></script><link rel="stylesheet" href="css/inline_styles.css"></head>
+<body>
+    <div class="container-fluid">
+        <a href="#" title="Instruction/दिशानिर्देश" class="help" data-bs-toggle="modal" data-bs-target="#myModal">
+            <span class="item"> <img src="online/content/images/instruction.png">  </span>
+            <div class="circle" style="animation-delay: 0s"></div>
+            <div class="circle" style="animation-delay: 1s"></div>
+            <div class="circle" style="animation-delay: 2s"></div>
+            <div class="circle" style="animation-delay: 3s"></div>
+        </a>
+        <div class="row">
+            <div class="col-md-6 loginsidebar">
+                <div class="row justify-content-md-center">
+                    <div class="col col-lg-2"> <img src="online/content/images/logo.png" class="img-fluid"> </div>
+                    <div class="col-md-12 deptname">
+                        <h5>UTTAR PRADESH PHARMACY COUNCIL<br><span class="hic">उत्तर प्रदेश फार्मेसी काउंसिल</span></h5>
+                        <h3>
+                            Portal for Pharmacists to avail Registration, Renewal, Transfer and Related Online Services of UPPC
+                            <br>
+                            <span class="hic">उत्तर प्रदेश फार्मेसी काउंसिल की पंजीकरण, नवीनीकरण, स्थानांतरण एवं अन्य संबंधित सेवाओं का ऑनलाइन लाभ प्राप्त करने हेतु फार्मासिस्टों के लिए पोर्टल</span>
+                        </h3>
+                    </div>
+                </div>
+            </div>
+            
+
+
+
+
+<div class="col-md-6" onload="changeHashOnLoad();">
+    <div class="p-4 p-lg-4 login-form">
+        <div class="text-center text-md-center mb-4 mt-md-0">
+            <h3 class="mb-0">  Login  For Registered Users<br><span class="hic">पंजीकृत उपयोक्ताओं हेतु लॉगिन</span> </h3>
+        </div>
+<form action="../Dashboard/index.html" enctype="multipart/form-data" id="FrmLogin" method="get">
+<input name="__RequestVerificationToken" type="hidden" value="hcwWztLXl0jrzobfGfScq-zM9Xqm64PrZjpG0qA9YkRMKDzbqMQQeaI02fhWsWXTXYsGekW10TFR5rBYDdIE1BiyysQ5mGIeTIh3gukUvjI1">            <div class="form-group mb-4">
+                <label for="email">Registered Mobile No./<span class="hic">पंजीकृत मोबाइल नंबर</span><span style="color: red;">*</span></label>
+                <input class="form-control numberonly" data-val="true" data-val-required="Please Enter Registered Mobile No." id="txtMobileNo" maxlength="15" name="MobileNo" placeholder="Enter 10-digit mobile number" tabindex="1" type="text" value="9214685330">
+                
+                <span class="field-validation-valid" data-valmsg-for="MobileNo" data-valmsg-replace="true" style="color:red; font-size:11px;"></span>
+            </div>
+            <div class="form-group mb-4">
+                <label for="password-field"> Password/<span class="hic">पासवर्ड</span><span style="color: red;">*</span></label>
+                <input class="form-control" data-val="true" data-val-required="Please Enter Password" id="txtPassword" maxlength="15" name="Password" placeholder="Enter Password" tabindex="2" type="password" value="qwertyuiop123">
+                <div><span toggle="#txtPassword" class="fa fa-eye field-icon toggle-password"><span class="tooltiptext"></span></span></div>
+                <span class="field-validation-valid" data-valmsg-for="Password" data-valmsg-replace="true" style="color:red; font-size:11px;"></span>
+            </div>
+            <div class="form-group">
+                <div class="row">
+                    <div class="col-md-12 col-lg-6 mb-3">
+                        <a href="/online/Account/ForgotPassword" class="small text-right" style="font-size:14px">Forgot Password ?<br><span class="hic">पासवर्ड भूल गए?</span></a>
+                    </div>
+                    <div class="col-md-12 col-lg-6 mb-3">
+                        <a href="../Request for Pharmacist Registration/index.html" class="small text-right" style="font-size:14px"> New to Portal? Register Here<br><span class="hic">पोर्टल पर नए हैं? यहां क्लिक कर पंजीकरण करें</span></a>
+                    </div>
+                </div>
+            </div>
+            <div class="d-grid">
+                <button type="submit" id="btnLogin" class="btn btn-danger btn-lg">
+                    Login/<span class="hic">लॉगिन</span>
+                </button>
+            </div>
+</form>    </div>
+</div>
+<div class="modal fade" id="concept-note" tabindex="-1" aria-labelledby="exampleModalLabel" style="display: none;" aria-hidden="true">
+    <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+            <div class="modal-header">
+                <!-- <h5 class="modal-title" id="exampleModalLabel">Concept Note</h5> -->
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <div class="row">
+                    <div class="col-md-6 enContent">
+                        <h3><strong>Portal for Pharmacists to avail Registration, Renewal, Transfer and Related Online Services of UPPC</strong></h3>
+                        <p>
+                            To go hand-in-hand with technology, Uttar Pradesh Pharmacy Council has automated its various services for the ease and good of Pharmacists, which were running offline previously.
+                            This portal facilitates pharmacists to get themselves registered with UPPC to avail its online services. To register, pharmacists need to fill their basic details and get their Mobile No./Email ID verified through <b>One Time Password</b>. After registration on portal, pharmacists can login and submit application for any of the following services for which they are eligible:
+                        </p>
+                        <ul>
+                            <li>Request for Pharmacist Registration</li>
+                            <li>Request for Renewal/Restoration of Pharmacist’s Registration</li>
+                            <li>Request for Transfer of Pharmacist from other Council to UPPC</li>
+                            <li>Request for NOC for Transfer from UPPC to other Council</li>
+                            <li>Request for Duplicate Certificate/Renewal Card Generation</li>
+                            <li>Request for Good Standing Certificate</li>
+                            <li>Request for Change/Upgradation in Qualification</li>
+                            <li>Request to Modify Name and Address</li>
+                        </ul>
+                        <p>User can also submit the Application Fee through the portal. Once the fee is submitted, application is forwarded on UPPC Login. Concerned authority scrutinizes the application and Approves/Rejects/Raises Query against the Application.</p>
+                        <p>Applicant will have to redress/answer the query, if any, raised by UPPC at the earliest.</p>
+                        <h4>Applicant can also:</h4>
+                        <ul>
+                            <li>Track the Status of Submitted Application</li>
+                            <li>Download the Submitted Application and Fee Payment Receipt</li>
+                            <li>Recover the password in case he/she forgets password</li>
+                            <li>Schedule appointment for Document Verification</li>
+                            <li>Apply for multiple services at a time</li>
+                            <li>Partially submit the application, and remaining part later</li>
+                            <li>Edit the filled details until fee is paid</li>
+                        </ul>
+                    </div>
+                    <div class="col-md-6 hiContent">
+                        <h3 class="hihed"><strong>उत्तर प्रदेश फार्मेसी काउंसिल की पंजीकरण, नवीनीकरण, स्थानांतरण एवं अन्य संबंधित सेवाओं का ऑनलाइन लाभ प्राप्त करने हेतु फार्मासिस्टों के लिए पोर्टल</strong></h3>
+                        <p>
+                            आधुनिक प्रौद्योगिकी को अपनाते हुए उत्तर प्रदेश फार्मेसी काउंसिल ने फार्मासिस्टों की सुगमता हेतु अपनी विभिन्न सेवाओं को स्वचालित किया है, जो पहले ऑफ़लाइन चल रही थीं।
+                            यह पोर्टल फार्मासिस्टों को काउंसिल की ऑनलाइन सेवाओं का लाभ प्राप्त करने हेतु यूपीपीसी के साथ पंजीकृत होने की सुविधा प्रदान करता है। पंजीकरण करने हेतु फार्मासिस्टों को अपना मूल विवरण भरना होगा एवं <b>One Time Password</b> (ओटीपी) के माध्यम से अपना मोबाइल नंबर/ईमेल आईडी सत्यापित करना होगा। पोर्टल पर पंजीकरण के पश्चात, फार्मासिस्ट लॉग इन कर सकते हैं एवं निम्नलिखित में से जिस भी सेवा के लिए वे पात्र हैं उसके लिए आवेदन कर सकते हैं:
+                        </p>
+                        <ul>
+                            <li>फार्मासिस्ट पंजीकरण हेतु अनुरोध</li>
+                            <li>फार्मासिस्ट के पंजीकरण के नवीनीकरण/बहाली हेतु अनुरोध</li>
+                            <li>फार्मासिस्ट को अन्य काउंसिल से यूपीपीसी में स्थानांतरित करने हेतु अनुरोध</li>
+                            <li>यूपीपीसी से अन्य काउंसिल में स्थानांतरण के लिए अनापत्ति प्रमाणपत्र हेतु अनुरोध</li>
+                            <li>डुप्लीकेट प्रमाणपत्र/नवीनीकरण कार्ड निर्गमन हेतु अनुरोध</li>
+                            <li>गुड स्टैंडिंग प्रमाणपत्र हेतु अनुरोध</li>
+                            <li>योग्यता में परिवर्तन/उन्नयन हेतु अनुरोध</li>
+                            <li>फार्मासिस्ट के नाम व पते में परिवर्तन हेतु अनुरोध</li>
+                        </ul>
+                        <p>उपयोक्ता, पोर्टल के माध्यम से आवेदन शुल्क जमा कर सकते हैं। शुल्क जमा करने के पश्चात, आवेदन यूपीपीसी लॉगिन पर अग्रेषित किया जाएगा। तत्पश्चात, संबंधित अधिकारी आवेदन की समीक्षा करेंगे एवं आवेदन को स्वीकृति/अस्वीकृति प्रदान करेंगे अथवा आपत्ति दर्ज करेंगे।</p>
+                        <p>आवेदक को यूपीपीसी द्वारा दर्ज की गई आपत्ति, यदि कोई हो, का शीघ्र निराकरण करना/उत्तर देना होगा।</p>
+                        <h4>उक्त के अतिरिक्त, आवेदक:</h4>
+                        <ul>
+                            <li>दर्ज किए गए आवेदन की स्थिति को ट्रैक कर सकते हैं</li>
+                            <li>दर्ज किए गए आवेदन व शुल्क भुगतान रसीद को डाउनलोड कर सकते हैं</li>
+                            <li>पासवर्ड भूल जाने की स्थिति में पासवर्ड पुनर्प्राप्त कर सकते हैं</li>
+                            <li>दस्तावेज सत्यापन हेतु तिथि व समय निर्धारित कर सकते हैं</li>
+                            <li>एक बार में एक से अधिक सेवाओं के लिए आवेदन कर सकते हैं</li>
+                            <li>आंशिक रूप से आवेदन दर्ज कर सकते हैं तथा शेष आवेदन बाद में</li>
+                            <li>शुल्क का भुगतान होने तक भरे हुए विवरण में संशोधन कर सकते हैं</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-info" data-bs-dismiss="modal">Close</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script src="online/content/js/jquery_min.js"></script>
+<script src="online/content/js/sweetalert.min.js"></script>
+<script src="online/scripts/aes.js"></script>
+
+
+
+
+
+
+
+
+
+
+        </div>
+    </div>
+    <footer>
+        <div class="row">
+            <div class="col-md-4">
+                <ul class="foot-list">
+                    <li>© Uttar Pradesh Pharmacy Council/उत्तर प्रदेश फार्मेसी काउंसिल</li>
+                </ul>
+            </div>
+            <div class="col-md-5 text-center pt-1">
+                <b>Technical Helpline: </b>0522-4150500 <small>Monday to Friday (10 AM - 6 PM)</small>
+            </div>
+            <!-- <div class="col-md-3 text-end"> -->
+                <!-- <ul class="foot-list"> -->
+                    <!-- <li>Powered by <a href="http://otpl.co.in/" target="_blank">OmniNet/ओमनीनेट</a> द्वारा संचालित</li> -->
+                <!-- </ul> -->
+            <!-- </div> -->
+        </div>
+    </footer>
+    <div class="modal fade" id="myModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="exampleModalLabel">Instructions/दिशानिर्देश</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="row">
+                        <div class="col-md-6 d-grid">
+                            <a href="/online/Content/RequiredDocuments/UPPC_Portal_RegistrationAndLoginInstructionsEn.pdf" target="_blank" class="btn btn-lg btn-outline-primary" style="font-size:1.1rem; font-weight:800;"><span class="icons icon-cloud-download"></span><br>Download Instructions in English</a>
+                        </div>
+                        <div class="col-md-6 d-grid">
+                            <a href="/online/Content/RequiredDocuments/UPPC_Portal_RegistrationAndLoginInstructionsHi.pdf" target="_blank" class="btn btn-lg btn-outline-primary" style="font-size: 1.05rem;"><span class="icons icon-cloud-download"></span><br>हिन्दी के दिशानिर्देश डाउनलोड करें</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-primary" data-bs-dismiss="modal">Close</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="online/content/js/jquery_min.js"></script>
+    <script src="online/content/js/bootstrap.js"></script>
+    <script type="text/javascript" src="online/content/js/jquery.nanoscroller.min.js"></script>
+    <script src="online/content/js/sweetalert.min.js"></script>
+    
+
+
+<script src="js/login.js"></script>
+</body></html>
