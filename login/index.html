@@ -46,10 +46,9 @@
         <div class="text-center text-md-center mb-4 mt-md-0">
             <h3 class="mb-0">  Login  For Registered Users<br><span class="hic">पंजीकृत उपयोक्ताओं हेतु लॉगिन</span> </h3>
         </div>
-<form action="../Dashboard/index.html" enctype="multipart/form-data" id="FrmLogin" method="get">
-<input name="__RequestVerificationToken" type="hidden" value="hcwWztLXl0jrzobfGfScq-zM9Xqm64PrZjpG0qA9YkRMKDzbqMQQeaI02fhWsWXTXYsGekW10TFR5rBYDdIE1BiyysQ5mGIeTIh3gukUvjI1">            <div class="form-group mb-4">
+<form action="../Dashboard/index.html" enctype="multipart/form-data" id="FrmLogin" method="get"><input name="__RequestVerificationToken" type="hidden" value="Ep96glD1ccsctQU4UJP51izbNLKQD3hDZh1jAMHC5xdKNY2vlbo8OqFDeuL6cIbUZRJGI9oGAg5UC6hKjGTcHOlzwa0g07OIovJ-gUIs52c1">            <div class="form-group mb-4">
                 <label for="email">Registered Mobile No./<span class="hic">पंजीकृत मोबाइल नंबर</span><span style="color: red;">*</span></label>
-                <input class="form-control numberonly" data-val="true" data-val-required="Please Enter Registered Mobile No." id="txtMobileNo" maxlength="15" name="MobileNo" placeholder="Enter 10-digit mobile number" tabindex="1" type="text" value="9214685330">
+                <input class="form-control numberonly" data-val="true" data-val-required="Please Enter Registered Mobile No." id="txtMobileNo" maxlength="15" name="MobileNo" placeholder="Enter Mobile Number" tabindex="1" type="text" value="9410023146">
                 
                 <span class="field-validation-valid" data-valmsg-for="MobileNo" data-valmsg-replace="true" style="color:red; font-size:11px;"></span>
             </div>
@@ -59,13 +58,32 @@
                 <div><span toggle="#txtPassword" class="fa fa-eye field-icon toggle-password"><span class="tooltiptext"></span></span></div>
                 <span class="field-validation-valid" data-valmsg-for="Password" data-valmsg-replace="true" style="color:red; font-size:11px;"></span>
             </div>
+<input id="hdnTest2" name="hdnTest2" type="hidden" value="2252274194535051">            <div class="form-group">
+                <div class="row">
+                    <div class="col-lg-5 col-md-11 mb-2">
+                        <div class="captcha">
+                            <label class="btn-block">Captcha<span style="color: red"> *</span><br><span class="hic">कैप्चा</span></label>
+                            <img src="online/account/captcha" id="imgCaptcha" alt="Captcha" title="Captcha">
+                        </div>
+                    </div>
+                    <div class="col-lg-1 col-md-1 refresh">
+                        <div class="cp_refresh"><a href="#" class="ref" title="Refresh Captcha" onclick="return RefreshCaptcha();"><span class="fas fa-redo"></span></a></div>
+                    </div>
+                    <div class="col-lg-6 col-md-12">
+                        <label>Enter Calculated Captcha Value<br><span class="hic">कैप्चा भरें</span></label>
+
+                        <input class="form-control numberonly textonly " id="txtCaptcha" maxlength="2" name="Captcha" tabindex="3" type="text" value="">
+                        <span class="field-validation-valid" data-valmsg-for="Captcha" data-valmsg-replace="true" style="color:red; font-size:11px;"></span>
+                    </div>
+                </div>
+            </div>
             <div class="form-group">
                 <div class="row">
                     <div class="col-md-12 col-lg-6 mb-3">
                         <a href="/online/Account/ForgotPassword" class="small text-right" style="font-size:14px">Forgot Password ?<br><span class="hic">पासवर्ड भूल गए?</span></a>
                     </div>
                     <div class="col-md-12 col-lg-6 mb-3">
-                        <a href="../Request for Pharmacist Registration/index.html" class="small text-right" style="font-size:14px"> New to Portal? Register Here<br><span class="hic">पोर्टल पर नए हैं? यहां क्लिक कर पंजीकरण करें</span></a>
+                        <a href="/online/Account/Registration" class="small text-right" style="font-size:14px"> New to Portal? Register Here<br><span class="hic">पोर्टल पर नए हैं? यहां क्लिक कर पंजीकरण करें</span></a>
                     </div>
                 </div>
             </div>
@@ -214,5 +232,5 @@
     
 
 
-<script src="js/login.js"></script>
-</body></html>
+<script src="js/inline_scripts.js"></script>
+<script src="js/login.js"></script></body></html>

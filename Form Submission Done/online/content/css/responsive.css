@@ -1,0 +1,396 @@
+
+.inline-radio label {
+    display: inline-block;
+    padding: 5px;
+}
+
+@media screen and (min-device-width:1470px) and (max-device-width:2560px) {
+}
+
+@media only screen and (max-width:1240px) {
+}
+
+@media only screen and (max-width:990px) {
+    .loginsidebar img {
+        width: 90px;
+        margin: 0 auto;
+        display: block;
+    }
+
+    .deptname h5 {
+        font-size: 1rem;
+    }
+
+    .deptname .hic {
+        font-size: 1rem;
+    }
+
+    .deptname h3 {
+        font-weight: 600;
+        font-size: 1.1rem;
+    }
+
+        .deptname h3 .hic {
+            font-size: 0.9rem;
+            padding: 10px;
+        }
+
+    .navbar-toggler {
+        color: #fff;
+        margin: 5px 0;
+    }
+
+
+    .topmenu {
+        position: inherit;
+    }
+
+    #navbarSupportedContent {
+        position: absolute;
+        top: 51px;
+        background-color: rgb(23, 92, 126);
+        left: 0px;
+        padding: 0px 25px;
+        z-index: 9;
+    }
+
+        #navbarSupportedContent .navbar-nav {
+            display: block;
+            float: right;
+        }
+
+            #navbarSupportedContent .navbar-nav li {
+                display: block;
+                float: left;
+            }
+
+    .mobulename li {
+        width: 50%;
+    }
+
+        .mobulename li a {
+            font-size: 1.15rem;
+        }
+}
+
+@media only screen and (max-width:767px) {
+    .contentwraper { padding-top:0px;
+    }
+    .header { position:relative;
+    }
+    .hic {
+        font-size: 100%;
+    }
+    .inline-radio label {
+        display:block;
+        padding:10px 0px; text-align:left; font-size:16px;
+    }
+
+    .admlogoimg img {
+        max-width: 16% !important;
+        margin: 5px auto;
+        display: block;
+    }
+    .admheader {
+        background-color: #f1f7fd
+    }
+        .admheader .col-md-auto {
+            background-color: #475a6c
+        }
+        .admheader .col {
+            flex: initial;
+        }
+    .admdept-text { padding:5px 20px; border:1px solid #ccc; text-align:center;
+    }
+    .admheader .profileicon {
+        margin: 4px 0px;
+        float: right;
+    }
+    .admheader .navbar-nav, .admheader .navbar-nav li {
+        float: none !important;
+    }
+    .admheader #navbarSupportedContent { padding:0px !important;
+    }
+    .admheader .dropdown-toggle::after { float:right;
+    }
+    .admheader .mainmenu .dropdown-menu { max-width:100%;
+    }
+
+    .adm-content-area .pagebody {
+        padding: 0px 15px 15px 15px;
+    }
+    .adm-content-area .actionbtn .col-sm-3 {
+        width: 33%;
+    }
+    .adm-content-area .col-sm-3, .adm-content-area .col-sm-1, .adm-content-area .col-sm-2, .adm-content-area .col-sm-4 {
+        width: 100%;
+    }
+        .adm-content-area .col-md-1.d-grid, .adm-content-area .col-sm-1.d-grid, .adm-content-area .col-sm-2.d-grid {
+            margin-top: 5px;
+        }
+        .adm-content-area .col-md-1.d-grid label, .adm-content-area .col-sm-1.d-grid label, .adm-content-area .col-sm-2.d-grid label {
+            display: none;
+        }
+ 
+    .modal-dialog.modal-md {
+        width: 98% !important;
+    }
+}
+
+@media only screen and (max-width:640px) {
+    .loginsidebar img {
+        width: 90px;
+        margin: 0 auto;
+        display: block;
+    }
+
+    .deptname h5 {
+        font-size: 1rem;
+    }
+
+    .deptname .hic {
+        font-size: 1rem;
+    }
+
+    .deptname h3 {
+        font-weight: 600;
+        font-size: 1.1rem;
+    }
+
+        .deptname h3 .hic {
+            font-size: 0.9rem;
+            padding: 10px;
+        }
+
+    .loginsidebar {
+        background-image: none;
+    }
+
+    .login-form {
+        width: 100%;
+    }
+
+    .item {
+        width: 80px;
+        height: 22px;
+        margin: 0px auto;
+        border-radius: 0;
+        background: transparent;
+    }
+
+        .item img {
+            display: none;
+        }
+
+    span.item:after {
+        content: "Instructions";
+        text-decoration: none;
+        font-size: 1rem;
+        font-weight: 800;
+        color: #ffffff;
+    }
+
+    .help {
+        width: 80px;
+        height: 0px;
+        position: absolute;
+        left: auto;
+        right: 25px;
+        margin: 0px auto;
+        border-radius: 0;
+        top: 2%;
+        text-align: center;
+    }
+
+    .circle {
+        display: none;
+    }
+
+    .cp_refresh {
+        padding: 10px 15px 25px 0px;
+    }
+
+    img#imgCaptcha {
+        height: 50px;
+        width: 100%;
+        border: 1px solid #ccc;
+    }
+
+    footer {
+        padding: 0px 5px;
+        height: 46px;
+        position: relative;
+    }
+
+    .foot-list li {
+        padding: 3px 5px 0px;
+        text-align: center;
+        display: block;
+    }
+
+    .navbar-toggler {
+        color: #fff;
+        margin: 5px 0;
+    }
+
+    .mainmenu {
+        display: none;
+    }
+
+    .topmenu {
+        position: inherit;
+    }
+
+    #navbarSupportedContent {
+        position: absolute;
+        top: 75px;
+        background-color: rgb(23, 92, 126);
+        left: 0px;
+        padding: 0px 25px;
+    }
+
+        #navbarSupportedContent .navbar-nav {
+            display: block;
+            float: right;
+        }
+
+            #navbarSupportedContent .navbar-nav li {
+                display: block;
+                float: left;
+            }
+
+    .mobulename li {
+        width: 100%;
+    }
+}
+
+@media only screen and (max-width:410px) {
+    .loginsidebar img {
+        width: 90px;
+        margin: 0 auto;
+        display: block;
+    }
+
+    .deptname h5 {
+        font-size: 1rem;
+    }
+
+    .deptname .hic {
+        font-size: 1rem;
+    }
+
+    .deptname h3 {
+        font-weight: 600;
+        font-size: 1.1rem;
+    }
+
+        .deptname h3 .hic {
+            font-size: 0.9rem;
+            padding: 10px;
+        }
+
+    .loginsidebar {
+        background-image: none;
+    }
+
+    .login-form {
+        width: 100%;
+    }
+
+    .item {
+        width: 80px;
+        height: 22px;
+        margin: 0px auto;
+        border-radius: 0;
+        background: transparent;
+    }
+
+        .item img {
+            display: none;
+        }
+
+    span.item:after {
+        content: "Instructions";
+        text-decoration: none;
+        font-size: 1rem;
+        font-weight: 800;
+        color: #ffffff;
+    }
+
+    .help {
+        width: 80px;
+        height: 0px;
+        position: absolute;
+        left: auto;
+        right: 25px;
+        margin: 0px auto;
+        border-radius: 0;
+        top: 2%;
+        text-align: center;
+    }
+
+    .circle {
+        display: none;
+    }
+
+    .cp_refresh {
+        padding: 10px 15px 25px 0px;
+    }
+
+    img#imgCaptcha {
+        height: 50px;
+        width: 100%;
+        border: 1px solid #ccc;
+    }
+
+    footer {
+        padding: 0px 5px;
+        height: 46px;
+        position: relative;
+    }
+
+    .foot-list li {
+        padding: 3px 5px 0px;
+        text-align: center;
+        display: block;
+    }
+
+    .navbar-toggler {
+        color: #fff;
+        margin: 5px 0;
+    }
+
+    .mainmenu {
+        display: none;
+    }
+
+    .topmenu {
+        position: inherit;
+    }
+
+    #navbarSupportedContent {
+        position: absolute;
+        top: 66px;
+        background-color: rgb(23, 92, 126);
+        left: 0px;
+        padding: 0px 25px;
+    }
+
+        #navbarSupportedContent .navbar-nav {
+            display: block;
+            float: right;
+        }
+
+            #navbarSupportedContent .navbar-nav li {
+                display: block;
+                float: left;
+            }
+
+    .moudlename {
+        font-size: 1.1rem;
+    }
+
+    .mobulename li {
+        width: 100%;
+    }
+}

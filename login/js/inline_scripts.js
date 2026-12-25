@@ -92,39 +92,7 @@ function changeHashOnLoad() {
 
 
 
-    $('#btnLogin').click(function () {
-        debugger;
-
-        var seed = $("#hdnTest2").val();
-
-        debugger;
-        var username = $("#txtMobileNo").val();
-        var password = $("#txtPassword").val();
-        var capcha = $("#txtCaptcha").val();
-        if (username == "") {
-            swal("", "Provide Login Id", "information");
-            $("#MobileNo").focus();
-            return false;
-        }
-        if (password.toUpperCase() == "C2ED18676D55983B777625D865440882" || password == "") {
-            swal("", "Provide Password", "information");
-            $("#Password").focus();
-            return false;
-        }
-        if (capcha == "") {
-            swal("", "Provide Captcha", "information");
-            $("#Captcha").focus();
-            return false;
-        }
-
-        debugger;
-        //$("#txtPassword").val(encriptdataAES(seed, password));
-        //$("#txtMobileNo").val(encriptdataAES(seed, username));
-        //$("#hdnLoginId").val(encriptdataAES(seed, username));
-
-       /* getClient();*/
-        return true;
-    });
+    $('#btnLogin').off('click');
     function encriptdataAES(keyReq, ValueToEnc) {
         debugger;
         var key = CryptoJS.enc.Utf8.parse(keyReq);
