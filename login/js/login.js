@@ -49,9 +49,14 @@
             return;
         }
 
-        sessionStorage.setItem("uppcDemoLoggedIn", "true");
-        sessionStorage.setItem("uppcDemoMobile", mobile);
-        window.location.href = "../Dashboard/index.html";
+        try {
+            sessionStorage.setItem("uppcDemoLoggedIn", "true");
+            sessionStorage.setItem("uppcDemoMobile", mobile);
+        } catch (error) {
+            // Storage can be unavailable for local files or restricted browser sessions.
+        }
+
+        window.location.assign(new URL("../Dashboard/index.html", window.location.href).href);
     });
 
 })();
